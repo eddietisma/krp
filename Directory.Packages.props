@@ -22,7 +22,7 @@
     <PackageVersion Include="Microsoft.SourceLink.GitHub" Version="10.0.403" />
     <PackageVersion Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.23.0" />
     <PackageVersion Include="Moq" Version="4.21.0" />
-    <PackageVersion Include="MSTest" Version="4.5.2" />
+    <PackageVersion Include="MSTest" Version="4.5.3" />
     <PackageVersion Include="Spectre.Console" Version="0.57.2" />
     <PackageVersion Include="System.ServiceProcess.ServiceController" Version="10.0.11" />
     <PackageVersion Include="Testcontainers.K3s" Version="4.16.0" />
